@@ -1,0 +1,649 @@
+{
+  "source": "https://fumen-database.com/",
+  "credit": "Chart constants and measurements are from 太鼓の達人 譜面とかデータベース (fumen-database.com), republished here with its operator's leave.",
+  "difficultyReadAt": "2026-12-16T01:18:56.206Z",
+  "songs": [
+    {
+      "id": 106,
+      "title": "Day by Day！",
+      "constants": {
+        "ura": {
+          "constant": 9.5,
+          "totalNotes": 833,
+          "rollSeconds": 3.448,
+          "balloonCount": 8,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 663,
+      "title": "風雲！バチお先生",
+      "constants": {
+        "ura": {
+          "constant": 9.9,
+          "totalNotes": 694,
+          "rollSeconds": 7.88,
+          "balloonCount": 0,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1373,
+      "title": "千年之恋",
+      "constants": {
+        "oni": {
+          "constant": 6.6,
+          "totalNotes": 389,
+          "rollSeconds": 7.378,
+          "balloonCount": 75,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1374,
+      "title": "永不失聯的愛 Unbreakable Love",
+      "constants": {
+        "oni": {
+          "constant": 6.2,
+          "totalNotes": 322,
+          "rollSeconds": 5.118,
+          "balloonCount": 24,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1375,
+      "title": "YIN XING DE CHI BANG",
+      "constants": {
+        "oni": {
+          "constant": 4,
+          "totalNotes": 190,
+          "rollSeconds": 3.868,
+          "balloonCount": 44,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1376,
+      "title": "Those Bygone Years",
+      "constants": {
+        "oni": {
+          "constant": 6.8,
+          "totalNotes": 275,
+          "rollSeconds": 3.987,
+          "balloonCount": 92,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1470,
+      "title": "Rough: CHA0Z",
+      "constants": {
+        "oni": {
+          "constant": 11.4,
+          "totalNotes": 987,
+          "rollSeconds": 4.53,
+          "balloonCount": 11,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1496,
+      "title": "The Encounter Code",
+      "constants": {
+        "oni": {
+          "constant": 10.1,
+          "totalNotes": 910,
+          "rollSeconds": 4.505,
+          "balloonCount": 51,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1497,
+      "title": "ln(guis·tics)",
+      "constants": {
+        "oni": {
+          "constant": 10.8,
+          "totalNotes": 1076,
+          "rollSeconds": 1.071,
+          "balloonCount": 3,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1498,
+      "title": "Remnath",
+      "constants": {
+        "oni": {
+          "constant": 10.8,
+          "totalNotes": 1103,
+          "rollSeconds": 2.005,
+          "balloonCount": 0,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1499,
+      "title": "When Enemies Collapse",
+      "constants": {
+        "ura": {
+          "constant": 10.4,
+          "totalNotes": 982,
+          "rollSeconds": 3.355,
+          "balloonCount": 0,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        },
+        "oni": {
+          "constant": 8.3,
+          "totalNotes": 701,
+          "rollSeconds": 3.324,
+          "balloonCount": 109,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1509,
+      "title": "サイクル・オブ・リバース",
+      "constants": {
+        "oni": {
+          "constant": 8.9,
+          "totalNotes": 765,
+          "rollSeconds": 6.522,
+          "balloonCount": 50,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1510,
+      "title": "河童の皿はこんなにも",
+      "constants": {
+        "oni": {
+          "constant": 9.9,
+          "totalNotes": 670,
+          "rollSeconds": 5.083,
+          "balloonCount": 31,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1514,
+      "title": "やれんのか夏！？アソビタイガー！",
+      "constants": {
+        "oni": {
+          "constant": 9.8,
+          "totalNotes": 876,
+          "rollSeconds": 2.316,
+          "balloonCount": 2,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1515,
+      "title": "カリスマックス",
+      "constants": {
+        "oni": {
+          "constant": 7.6,
+          "totalNotes": 361,
+          "rollSeconds": 2.853,
+          "balloonCount": 18,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1517,
+      "title": "サウダージ",
+      "constants": {
+        "oni": {
+          "constant": 7.8,
+          "totalNotes": 334,
+          "rollSeconds": 3.914,
+          "balloonCount": 44,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1520,
+      "title": "釣りスピリッツ ワンダー メドレー",
+      "constants": {
+        "oni": {
+          "constant": 8.1,
+          "totalNotes": 434,
+          "rollSeconds": 4.196,
+          "balloonCount": 0,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1521,
+      "title": "湾岸ミッドナイト マキシマムチューン 6RR PLUS メドレー Vol.1",
+      "constants": {
+        "oni": {
+          "constant": 8.4,
+          "totalNotes": 594,
+          "rollSeconds": 2.839,
+          "balloonCount": 39,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1522,
+      "title": "HYPERNOVA",
+      "constants": {
+        "oni": {
+          "constant": 10.3,
+          "totalNotes": 1096,
+          "rollSeconds": 2.736,
+          "balloonCount": 72,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        },
+        "ura": {
+          "constant": 10.8,
+          "totalNotes": 1303,
+          "rollSeconds": 1.862,
+          "balloonCount": 58,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1523,
+      "title": "Vrykolakas",
+      "constants": {
+        "oni": {
+          "constant": 10.3,
+          "totalNotes": 998,
+          "rollSeconds": 4.632,
+          "balloonCount": 59,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        },
+        "ura": {
+          "constant": 11.2,
+          "totalNotes": 1346,
+          "rollSeconds": 1.333,
+          "balloonCount": 4,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1524,
+      "title": "resume:story",
+      "constants": {
+        "ura": {
+          "constant": 10.7,
+          "totalNotes": 1042,
+          "rollSeconds": 2.905,
+          "balloonCount": 62,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        },
+        "oni": {
+          "constant": 8.6,
+          "totalNotes": 531,
+          "rollSeconds": 15.041,
+          "balloonCount": 39,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1525,
+      "title": "えびチリ、はじめました",
+      "constants": {
+        "oni": {
+          "constant": 6.8,
+          "totalNotes": 431,
+          "rollSeconds": 1.864,
+          "balloonCount": 16,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1526,
+      "title": "夜の踊り子",
+      "constants": {
+        "oni": {
+          "constant": 7.6,
+          "totalNotes": 529,
+          "rollSeconds": 13.172,
+          "balloonCount": 5,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1527,
+      "title": "ルミナス-Luminous",
+      "constants": {
+        "oni": {
+          "constant": 6.4,
+          "totalNotes": 283,
+          "rollSeconds": 4.556,
+          "balloonCount": 41,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1528,
+      "title": "湾岸ミッドナイト マキシマムチューン 6RR PLUS メドレー Vol.2",
+      "constants": {
+        "oni": {
+          "constant": 8.6,
+          "totalNotes": 641,
+          "rollSeconds": 1.042,
+          "balloonCount": 7,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1530,
+      "title": "Nivalis*Anima",
+      "constants": {
+        "oni": {
+          "constant": 10.6,
+          "totalNotes": 1079,
+          "rollSeconds": 6.113,
+          "balloonCount": 6,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        },
+        "ura": {
+          "constant": 11.2,
+          "totalNotes": 1326,
+          "rollSeconds": 3.852,
+          "balloonCount": 5,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1531,
+      "title": "魔宵月",
+      "constants": {
+        "oni": {
+          "constant": 10.5,
+          "totalNotes": 639,
+          "rollSeconds": 5.095,
+          "balloonCount": 58,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        },
+        "ura": {
+          "constant": 11.1,
+          "totalNotes": 1013,
+          "rollSeconds": 1.81,
+          "balloonCount": 0,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1532,
+      "title": "銀の黎明か、黒の晶華か。",
+      "constants": {
+        "oni": {
+          "constant": 10.8,
+          "totalNotes": 1053,
+          "rollSeconds": 2.59,
+          "balloonCount": 37,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        },
+        "ura": {
+          "constant": 11.6,
+          "totalNotes": 1501,
+          "rollSeconds": 1.754,
+          "balloonCount": 9,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    },
+    {
+      "id": 1533,
+      "title": "Sweet Sweet Magic",
+      "constants": {
+        "oni": {
+          "constant": 8.8,
+          "totalNotes": 652,
+          "rollSeconds": 2.263,
+          "balloonCount": 10,
+          "composite": 0,
+          "avgDensity": 0,
+          "instDensity": 0,
+          "separation": 0,
+          "bpmChange": 0,
+          "hsChange": 0,
+          "readAt": "2026-12-16T01:18:56.206Z"
+        }
+      }
+    }
+  ]
+}
