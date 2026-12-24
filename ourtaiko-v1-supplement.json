@@ -1,7 +1,7 @@
 {
   "source": "https://fumen-database.com/",
   "credit": "Chart constants and measurements are from 太鼓の達人 譜面とかデータベース (fumen-database.com), republished here with its operator's leave.",
-  "difficultyReadAt": "2026-12-23T12:33:07.768Z",
+  "difficultyReadAt": "2026-12-24T15:27:35.217Z",
   "songs": [
     {
       "id": 106,
@@ -197,11 +197,11 @@
       "id": 1499,
       "title": "When Enemies Collapse",
       "constants": {
-        "oni": {
-          "constant": 8.3,
-          "totalNotes": 701,
-          "rollSeconds": 3.324,
-          "balloonCount": 109,
+        "ura": {
+          "constant": 10.4,
+          "totalNotes": 982,
+          "rollSeconds": 3.355,
+          "balloonCount": 0,
           "composite": 0,
           "avgDensity": 0,
           "instDensity": 0,
@@ -210,11 +210,11 @@
           "hsChange": 0,
           "readAt": "2026-12-16T01:18:56.206Z"
         },
-        "ura": {
-          "constant": 10.4,
-          "totalNotes": 982,
-          "rollSeconds": 3.355,
-          "balloonCount": 0,
+        "oni": {
+          "constant": 8.3,
+          "totalNotes": 701,
+          "rollSeconds": 3.324,
+          "balloonCount": 109,
           "composite": 0,
           "avgDensity": 0,
           "instDensity": 0,
@@ -426,11 +426,11 @@
       "id": 1524,
       "title": "resume:story",
       "constants": {
-        "oni": {
-          "constant": 8.6,
-          "totalNotes": 531,
-          "rollSeconds": 15.041,
-          "balloonCount": 39,
+        "ura": {
+          "constant": 10.7,
+          "totalNotes": 1042,
+          "rollSeconds": 2.905,
+          "balloonCount": 62,
           "composite": 0,
           "avgDensity": 0,
           "instDensity": 0,
@@ -439,11 +439,11 @@
           "hsChange": 0,
           "readAt": "2026-12-16T01:18:56.206Z"
         },
-        "ura": {
-          "constant": 10.7,
-          "totalNotes": 1042,
-          "rollSeconds": 2.905,
-          "balloonCount": 62,
+        "oni": {
+          "constant": 8.6,
+          "totalNotes": 531,
+          "rollSeconds": 15.041,
+          "balloonCount": 39,
           "composite": 0,
           "avgDensity": 0,
           "instDensity": 0,
