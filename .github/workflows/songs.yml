@@ -62,5 +62,5 @@ jobs:
           fi
           git commit -m "Record the song list"
           # The charts' job may have moved main meanwhile: the commit goes on top of it.
-          git pull --rebase origin main
+          git pull --rebase origin "$GITHUB_REF_NAME"
           git push
