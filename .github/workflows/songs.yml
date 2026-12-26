@@ -1,0 +1,66 @@
+name: Songs
+
+# Once a day: read the song list's sources that are due, and keep the list merged from them.
+on:
+  schedule:
+    - cron: "17 23 * * *"
+  workflow_dispatch:
+    inputs:
+      app_ref:
+        description: The branch of A Better Taiko Hiroba to merge with
+        type: string
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: songs
+  cancel-in-progress: false
+
+jobs:
+  songs:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check out the app, whose code reads and merges the sources
+        uses: actions/checkout@v7
+        with:
+          repository: HicirTech/A-Better-Taiko-Hiroba
+          # A scheduled run has no inputs, and merges with main.
+          ref: ${{ inputs.app_ref || 'main' }}
+          path: abth
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+
+      - name: Install the app's tools
+        working-directory: abth
+        run: bun install --frozen-lockfile
+
+      - name: Install a display for the browser window
+        run: sudo apt-get update && sudo apt-get install -y xvfb
+
+      # The window opens another site's pages, so it keeps Chromium's sandbox, which needs this.
+      - name: Let the browser window use its sandbox
+        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
+      # A source that fails keeps its last read, so the list is written whatever answers.
+      - name: Read the sources and merge the list
+        run: xvfb-run -a bun abth/gui/scripts/abth-cdn/song-list.ts --dir songs
+
+      - name: Keep the list and its sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add songs
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Record the song list"
+          # The charts' job may have moved main meanwhile: the commit goes on top of it.
+          git pull --rebase origin main
+          git push
