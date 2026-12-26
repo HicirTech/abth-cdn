@@ -2,6 +2,9 @@ name: Songs
 
 # Once a day: read the song list's sources that are due, and keep the list merged from them.
 on:
+  # For the trial before the merge alone: this goes, with the branch named below, before it.
+  push:
+    branches: [publish-one-song-list]
   schedule:
     - cron: "17 23 * * *"
   workflow_dispatch:
@@ -30,7 +33,7 @@ jobs:
         with:
           repository: HicirTech/A-Better-Taiko-Hiroba
           # A scheduled run has no inputs, and merges with main.
-          ref: ${{ inputs.app_ref || 'main' }}
+          ref: ${{ inputs.app_ref || (github.event_name == 'push' && '308-publish-one-song-list-merged-from-five-sources-on-abth-cdn') || 'main' }}
           path: abth
 
       - uses: oven-sh/setup-bun@v2
