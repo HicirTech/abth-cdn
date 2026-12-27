@@ -1,7 +1,15 @@
 {
   "ese": "cab4dc84680f3f73375e05d0e140c669923cdbfb",
-  "builtAt": "2026-12-27T09:37:51.383Z",
-  "songs": 1362,
-  "charts": 5719,
-  "skipped": []
+  "inputs": "56330087025caf5c6b96e4db24bb9da98d31b318d18b73aef150168de029858c",
+  "builtAt": "2026-12-27T10:30:23.682Z",
+  "songs": 1385,
+  "charts": 5836,
+  "skipped": [],
+  "borrowed": {
+    "28/oni": "https://file.taiko.wiki/img/107786d5-68af-4bb5-a860-c2bc66a72239",
+    "1397/easy": "https://file.taiko.wiki/img/406adb77-c7df-49d4-8419-034a95619db3",
+    "1397/normal": "https://file.taiko.wiki/img/611fcfce-3557-4a25-861a-59b3ee5a9f93",
+    "1397/hard": "https://file.taiko.wiki/img/7aa45961-9d1f-4d9e-89fd-2ebbca172a7c",
+    "1397/oni": "https://file.taiko.wiki/img/f1b82c0a-fd75-4b4d-99c9-145e60d7cfda"
+  }
 }
