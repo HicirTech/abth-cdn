@@ -18,5 +18,41 @@
  "1397/oni": {
   "from": "https://file.taiko.wiki/img/f1b82c0a-fd75-4b4d-99c9-145e60d7cfda",
   "kept": true
+ },
+ "1500/oni": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/LUMIN%CE%94/::ref/LUMIN%CE%94_2.png?rev=f917e75bbece9c1c31b1c0b4d4cf9728&t=20261008231702",
+  "kept": true
+ },
+ "1549/oni": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%88%E3%81%AA%E3%82%AD%E3%83%A5%E3%83%BC%E3%81%9F%E3%81%84/::ref/%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%88%E3%81%AA%E3%82%AD%E3%83%A5%E3%83%BC%E3%81%9F%E3%81%84.png?rev=ed7ad9f9dc50bea31b789c962348c7ef&t=20261216095802",
+  "kept": true
+ },
+ "1549/ura": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%88%E3%81%AA%E3%82%AD%E3%83%A5%E3%83%BC%E3%81%9F%E3%81%84%28%E8%A3%8F%E8%AD%9C%E9%9D%A2%29/::ref/%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%88%E3%81%AA%E3%82%AD%E3%83%A5%E3%83%BC%E3%81%9F%E3%81%84_%E8%A3%8F.png?rev=275ae7c7a8d96722f8d298e662532f2a&t=20261216094144",
+  "kept": true
+ },
+ "1550/oni": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/One%20Shot/::ref/One%20Shot.png?rev=d518fc86ae4fc3a41063ba695e06b489&t=20261216085757",
+  "kept": true
+ },
+ "1550/ura": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/One%20Shot%28%E8%A3%8F%E8%AD%9C%E9%9D%A2%29/::ref/One%20shot_%E8%A3%8F.png?rev=4e4de9c93bbc86dfa08810b2359999fb&t=20261216084306",
+  "kept": true
+ },
+ "1552/easy": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3/::ref/n.png?rev=e293fd8e03b6a54e6d1438ab8c260567&t=20230225192611",
+  "kept": true
+ },
+ "1552/normal": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%B5%E3%81%A4%E3%81%86/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3/::ref/n.png?rev=fc4bd1e995f728f0b2944299045babb4&t=20230225192716",
+  "kept": true
+ },
+ "1552/hard": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3/::ref/n_2.png?rev=a58007dd17f4d5c4085acc452c0b48fc&t=20261211224800",
+  "kept": true
+ },
+ "1552/oni": {
+  "from": "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3/::ref/n.png?rev=6fc1ef5647aa3fa68b114e6822fecd4e&t=20230225193011",
+  "kept": true
  }
 }
