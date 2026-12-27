@@ -1,12 +1,29 @@
 {"sources":[
 "official: not due, last read 2026-12-26T23:35:27.635Z",
 "ourtaiko: not due, last read 2026-12-26T23:35:27.635Z",
-"ese: not due, last read 2026-12-26T23:35:27.635Z",
-"taikoWiki: not due, last read 2026-12-26T23:35:27.635Z",
-"wikiwiki: not due, last read 2026-12-26T15:31:52.579Z",
-"wikiwiki's table is worth a read, for Try!-Tough!-Tight!, KAИNABI, クレーンシティ, MEKADON ～宇宙に消えたメカ太鼓～"
+"ese: read 2995 songs",
+"taikoWiki: read 1290 songs",
+"wikiwiki: not due, last read 2026-12-27T09:02:21.257Z",
+"wikiwiki's table is worth a read, for Try!-Tough!-Tight!, クレーンシティ, MEKADON ～宇宙に消えたメカ太鼓～",
+"picture 28/oni: read from file.taiko.wiki",
+"picture 1397/easy: read from file.taiko.wiki",
+"picture 1397/normal: read from file.taiko.wiki",
+"picture 1397/hard: read from file.taiko.wiki",
+"picture 1397/oni: read from file.taiko.wiki",
+"picture 1500/oni: cdn.wikiwiki.jp is read by hand",
+"picture 1549/oni: cdn.wikiwiki.jp is read by hand",
+"picture 1549/ura: cdn.wikiwiki.jp is read by hand",
+"picture 1550/oni: cdn.wikiwiki.jp is read by hand",
+"picture 1550/ura: cdn.wikiwiki.jp is read by hand",
+"picture 1552/easy: cdn.wikiwiki.jp is read by hand",
+"picture 1552/normal: cdn.wikiwiki.jp is read by hand",
+"picture 1552/hard: cdn.wikiwiki.jp is read by hand",
+"picture 1552/oni: cdn.wikiwiki.jp is read by hand"
 ],"unmatchedOfficial":[
 
+],"doubtfulCharts":[
+{"songNo":"1500","title":"LUMINΔ","paths":["07 Game Music/LUMINA/LUMINA.tja"],"why":"normal is ★6, not ★1; oni has 728 notes, not 723"},
+{"songNo":"1552","title":"クレーンシティ","paths":["09 Namco Original/Crane City/Crane City.tja"],"why":"hard has 520 notes, not 519"}
 ],"disagreements":[
 {"songNo":"8","difficulty":"hard","fact":"level","said":{"official":5,"ese":6,"taikoWiki":5}},
 {"songNo":"9","difficulty":"easy","fact":"maxCombo","said":{"ese":157,"taikoWiki":156}},
@@ -156,5 +173,5 @@
 {"songNo":"1522","difficulty":"normal","fact":"level","said":{"official":7,"ese":6,"taikoWiki":6}},
 {"songNo":"1531","difficulty":"normal","fact":"level","said":{"official":7,"ese":6,"taikoWiki":6}},
 {"songNo":"1531","difficulty":"hard","fact":"level","said":{"official":8,"ese":7,"taikoWiki":7}},
-{"songNo":"1548","difficulty":"normal","fact":"level","said":{"official":2,"taikoWiki":1}}
+{"songNo":"1548","difficulty":"normal","fact":"level","said":{"official":2,"ese":2,"taikoWiki":1}}
 ]}
