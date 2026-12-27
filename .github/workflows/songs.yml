@@ -1,6 +1,6 @@
 name: Songs
 
-# Once a day: read the song list's sources that are due, and keep the list merged from them.
+# Once a day: read the song list's sources but wikiwiki, and keep the list merged from them all.
 on:
   # For the trial before the merge alone: this goes, with the branch named below, before it.
   push:
@@ -44,16 +44,9 @@ jobs:
         working-directory: abth
         run: bun install --frozen-lockfile
 
-      - name: Install a display for the browser window
-        run: sudo apt-get update && sudo apt-get install -y xvfb
-
-      # The window opens another site's pages, so it keeps Chromium's sandbox, which needs this.
-      - name: Let the browser window use its sandbox
-        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
-
       # A source that fails keeps its last read, so the list is written whatever answers.
       - name: Read the sources and merge the list
-        run: xvfb-run -a bun abth/gui/scripts/abth-cdn/song-list.ts --dir songs
+        run: bun abth/gui/scripts/abth-cdn/song-list.ts --dir songs
 
       - name: Keep the list and its sources
         run: |
