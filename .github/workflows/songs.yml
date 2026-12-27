@@ -1,0 +1,59 @@
+name: Songs
+
+# Once a day: read the song list's sources but wikiwiki, and keep the list merged from them all.
+on:
+  schedule:
+    - cron: "17 23 * * *"
+  workflow_dispatch:
+    inputs:
+      app_ref:
+        description: The branch of A Better Taiko Hiroba to merge with
+        type: string
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: songs
+  cancel-in-progress: false
+
+jobs:
+  songs:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check out the app, whose code reads and merges the sources
+        uses: actions/checkout@v7
+        with:
+          repository: HicirTech/A-Better-Taiko-Hiroba
+          # A scheduled run has no inputs, and merges with main.
+          ref: ${{ inputs.app_ref || 'main' }}
+          path: abth
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+
+      - name: Install the app's tools
+        working-directory: abth
+        run: bun install --frozen-lockfile
+
+      # A source that fails keeps its last read, so the list is written whatever answers.
+      - name: Read the sources and merge the list
+        run: bun abth/gui/scripts/abth-cdn/song-list.ts --dir songs
+
+      - name: Keep the list and its sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add songs
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Record the song list"
+          # The charts' job may have moved main meanwhile: the commit goes on top of it.
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
